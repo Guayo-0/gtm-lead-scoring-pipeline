@@ -1,4 +1,5 @@
-# Equi — Agentic GTM: Demand Engine + Lead Pipeline
+# Agentic GTM: Demand Engine and Lead Pipeline
+Built as a take-home for a GTM role at a fintech (October 2026).
 
 Two deliverables, one thesis: **the same signal warehouse should produce both the content and the outreach.** Treating them as separate programs is why most alts distribution teams run a content calendar that nobody reads and a sequencer that nobody answers.
 
